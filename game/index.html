@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Kickoff — Five-a-Side Football</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070a16;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  #pitch {
+    display: block;
+    max-width: 100vw;
+    max-height: 100vh;
+    width: auto;
+    height: auto;
+    background: #0b1026;
+  }
+</style>
+</head>
+<body>
+<canvas id="pitch" width="1280" height="720" aria-label="Neon Kickoff, a five-a-side football game"></canvas>
+<noscript>Neon Kickoff needs JavaScript to play.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
